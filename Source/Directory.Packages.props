@@ -11,7 +11,7 @@
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="NSubstitute" Version="6.2.0" />
     <PackageVersion Include="PolySharp" Version="1.17.1" />
-    <PackageVersion Include="Sundew.Packaging.Publish" Version="10.0.18" />
+    <PackageVersion Include="Sundew.Packaging.Publish" Version="10.0.20" />
     <PackageVersion Include="StyleCop.Analyzers" Version="1.3.180" />
     <PackageVersion Include="System.Threading.Tasks.Extensions" Version="4.6.3" />
     <PackageVersion Include="TUnit" Version="1.87.12" />
